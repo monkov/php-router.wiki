@@ -1,6 +1,6 @@
 # Installation
 1. In the first place copy a file from `core/` to your project.
-2. When you already copy files to your project you must include `Router.php`
+2. When you already copy files to your project you must include a `Router.php`
 3. And now we must create an array of routes. For example:
 ```php
 $routs = 
@@ -23,7 +23,7 @@ $routs =
 ```
 * More about routes you can read [here.](https://github.com/monkov/php-router/wiki/Routes)
 * {{temp}} - some value(Template for function). More about it you can read [here](https://github.com/monkov/php-router/wiki/Templates)
-4. If you didn't want to  install router to root directory you could set base url of the router:
+4. If you didn't want to install a router to root directory you could set base url of the router:
 ```php
 $baseUrl = "/blog";
 ```
@@ -31,4 +31,4 @@ $baseUrl = "/blog";
 ```php
 $router = new Router($routs, $baseUrl)
 ```
-6. Good job! If you want to learn more about a router you can see other pages about it
+6. Good job! If you want to learn more about the router you can see other pages about it
