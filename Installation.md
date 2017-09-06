@@ -27,7 +27,7 @@ $routs =
 ```php
 $baseUrl = "/blog";
 ```
-5. Finaly we must create instance of object `Router`:
+5. Finaly we must create an instance of the object `Router`:
 ```php
 $router = new Router($routs, $baseUrl)
 ```
