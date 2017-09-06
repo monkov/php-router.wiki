@@ -6,17 +6,24 @@ Example. Firstly example of routes
 ```php
 $routs = [
      [
-          "uri" => "/blog/{{temp}}",
+          "uri" => "/user/{{temp}}",
           "handle" => function($param) {
-               echo $param;
+               echo "Hello, ".$temp;
           }
      ],
      [
-          "uri" => "/blog/news",
+          "uri" => "/user/new",
           "handle" => function() {
-               echo "News topic";
+               echo "Create your own user";
           }
      ]
 
 ]
 ```
+* {{temp}} - some dynamic variable. 
+
+Static pages have a higher priority then dynamic pages:
+
+For example: `www.example.com/user/Antony` output will be `Hello, Antony` 
+
+But if open `www.example.com/user/new` output will be `Create your own user`
