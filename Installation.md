@@ -31,4 +31,4 @@ $baseUrl = "/blog";
 ```php
 $router = new Router($routs, $baseUrl)
 ```
-6. Good job! If you want to learn more about router you can see other pages about it
+6. Good job! If you want to learn more about a router you can see other pages about it
