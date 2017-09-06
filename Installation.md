@@ -21,7 +21,7 @@ $routs =
 	]
 ];
 ```
-* {{temp}} - some value(Template for function). More about it you can read here
+* {{temp}} - some value(Template for function). More about it you can read [here](https://github.com/monkov/php-router/wiki/Templates)
 4. If you wantn't install router to root directory you can set base url of the router:
 ```php
 $baseUrl = "/blog";
