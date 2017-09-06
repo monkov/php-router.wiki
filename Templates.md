@@ -1,4 +1,5 @@
-# If you want to understand this topic you should read 
+# Waring
+If you want to understand this topic you should read [this.](https://github.com/monkov/php-router/wiki/Create-routs)
 # What is the Templates?
 ### Templates - some variable which uses for passing parameters to the function.
 Example. Firstly example of routs
