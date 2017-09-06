@@ -2,7 +2,7 @@
 If you want to understand this topic you should read [this.](https://github.com/monkov/php-router/wiki/Routes)
 # What is the Templates?
 ### Templates - some variable which uses for passing parameters to the function.
-Example. Firstly example of routs
+Example. Firstly example of routes
 ```php
 $routs = [
      [
