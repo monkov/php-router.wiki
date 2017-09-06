@@ -1,5 +1,5 @@
 # Installation
-1. Firstly copy a file from `core/` to your project.
+1. In the first place copy a file from `core/` to your project.
 2. When you already copy files to your project you must include `Router.php`
 3. And now we must create an array of routes. For example:
 ```php
