@@ -1,0 +1,33 @@
+# Installation
+1. Firstly copy file from `core/` to your project.
+2. When you already copy files to your project you must include `Router.php`
+3. And now we must create an array of arrays. Here example:
+```php
+$routs = 
+[
+        [
+		"uri" => "/{{temp}}",
+		"handle" => function($temp)
+			{
+                           echo $temp;
+			}
+	]
+        [
+		"uri" => "/nice",
+		"handle" => function()
+			{
+                           echo 'Hi';
+			}
+	]
+];
+```
+{{temp}} - some value(Template for function). More about it you can read here
+4. If you wantn't install router to root directory you can set base url of the router:
+```php
+$baseUrl = "/blog";
+```
+5. Finaly we must create instance of object `Router`:
+```php
+$router = new Router($routs, $baseUrl)
+```
+6. Good job! If you want to learn more about router you can see other pages about it
